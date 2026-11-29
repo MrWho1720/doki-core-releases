@@ -10,10 +10,10 @@
           "mc": "1.21.11",
           "loader": "fabric",
           "loaderVersion": null,
-          "coreVersion": "1.6.1",
-          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.6.1/doki-core-1.21.11-1.6.1.jar",
-          "sha1": "1371b1eb305a0543e7bdf66c58e050d07260fdec",
-          "sizeBytes": 1681694,
+          "coreVersion": "1.6.2",
+          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.6.2/doki-core-1.21.11-1.6.2.jar",
+          "sha1": "ae2227909d670c68de9f8b37d49783cb85cad9c8",
+          "sizeBytes": 1681938,
           "extraJars": [
             {
               "filename": "fabric-api-0.141.6+1.21.11.jar",
