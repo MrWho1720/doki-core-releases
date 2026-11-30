@@ -10,10 +10,10 @@
           "mc": "1.21.11",
           "loader": "fabric",
           "loaderVersion": null,
-          "coreVersion": "1.6.2",
-          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.6.2/doki-core-1.21.11-1.6.2.jar",
-          "sha1": "ae2227909d670c68de9f8b37d49783cb85cad9c8",
-          "sizeBytes": 1681938,
+          "coreVersion": "1.6.3",
+          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.6.3/doki-core-1.21.11-1.6.3.jar",
+          "sha1": "ff30458873c2c29198ff1a3be38246907000b8f9",
+          "sizeBytes": 1685632,
           "extraJars": [
             {
               "filename": "fabric-api-0.141.6+1.21.11.jar",
@@ -61,10 +61,10 @@
               "projectVersion": "8.2.0-fabric"
             },
             {
-              "filename": "entityculling-fabric-1.12.2-mc1.21.11.jar",
-              "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/bTu42fvx/entityculling-fabric-1.12.2-mc1.21.11.jar",
-              "sha1": "6e3ea8f9c8bc14ac91328314f4b270b6cf6927ab",
-              "sizeBytes": 1543912,
+              "filename": "entityculling-fabric-1.11.3-mc1.21.11.jar",
+              "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/CTabrwB1/entityculling-fabric-1.11.3-mc1.21.11.jar",
+              "sha1": "ce2e1cf7e343a625d184c80ccea582d468686a2e",
+              "sizeBytes": 1529094,
               "license": "LicenseRef-tr7zw-Protective-License",
               "sourceUrl": "https://github.com/tr7zw/EntityCulling",
               "projectVersion": "1.11.3"
@@ -116,10 +116,10 @@
           "mc": "26.3",
           "loader": "fabric",
           "loaderVersion": null,
-          "coreVersion": "1.6.2",
-          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.6.2/doki-core-26.3-1.6.2.jar",
-          "sha1": "9997ca4b9595107925e0f46dd9df88f76fe8fc81",
-          "sizeBytes": 1664832,
+          "coreVersion": "1.6.3",
+          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.6.3/doki-core-26.3-1.6.3.jar",
+          "sha1": "ac7dabd1a86b43f79e1c6da724c7726307c005b5",
+          "sizeBytes": 1668739,
           "extraJars": [
             {
               "filename": "fabric-api-0.165.0+26.3.jar",
@@ -167,10 +167,10 @@
               "projectVersion": "9.0.0-fabric"
             },
             {
-              "filename": "entityculling-fabric-1.12.2-mc26.3.jar",
-              "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/42iHT1ru/entityculling-fabric-1.12.2-mc26.3.jar",
-              "sha1": "56c3a85e1e665526861a701e6fcd0d65e922dd11",
-              "sizeBytes": 1522839,
+              "filename": "entityculling-fabric-1.11.3-mc26.3.jar",
+              "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/X1g3VhTx/entityculling-fabric-1.11.3-mc26.3.jar",
+              "sha1": "45f47f7a067f5efd733a32767dc3d1d770678b2a",
+              "sizeBytes": 1508547,
               "license": "LicenseRef-tr7zw-Protective-License",
               "sourceUrl": "https://github.com/tr7zw/EntityCulling",
               "projectVersion": "1.11.3"
@@ -190,10 +190,10 @@
           "mc": "26.2",
           "loader": "fabric",
           "loaderVersion": null,
-          "coreVersion": "1.6.2",
-          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.6.2/doki-core-26.2-1.6.2.jar",
-          "sha1": "11db4cf2f9f2c2f2e6d389f0e202ede332a26a3a",
-          "sizeBytes": 1660179,
+          "coreVersion": "1.6.3",
+          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.6.3/doki-core-26.2-1.6.3.jar",
+          "sha1": "deb0182c7e16524ac9c44cc954a45e7fb4f54cb1",
+          "sizeBytes": 1664065,
           "extraJars": [
             {
               "filename": "fabric-api-0.161.0+26.2.jar",
@@ -241,10 +241,10 @@
               "projectVersion": "9.0.0-fabric"
             },
             {
-              "filename": "entityculling-fabric-1.12.2-mc26.2.jar",
-              "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/M8qoBSI5/entityculling-fabric-1.12.2-mc26.2.jar",
-              "sha1": "4dc4395072d3f0b239c918ec20949ef443a97439",
-              "sizeBytes": 1522911,
+              "filename": "entityculling-fabric-1.11.3-mc26.2.jar",
+              "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/uXe0pIaz/entityculling-fabric-1.11.3-mc26.2.jar",
+              "sha1": "a2210d12bdeac78daf7bb2fdc6b5d85448642cdf",
+              "sizeBytes": 1508596,
               "license": "LicenseRef-tr7zw-Protective-License",
               "sourceUrl": "https://github.com/tr7zw/EntityCulling",
               "projectVersion": "1.11.3"
@@ -264,10 +264,10 @@
           "mc": "26.1.2",
           "loader": "fabric",
           "loaderVersion": null,
-          "coreVersion": "1.6.2",
-          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.6.2/doki-core-26.1.2-1.6.2.jar",
-          "sha1": "73788fc1683dc8349a9742a77af51294a29d7f95",
-          "sizeBytes": 1659066,
+          "coreVersion": "1.6.3",
+          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.6.3/doki-core-26.1.2-1.6.3.jar",
+          "sha1": "c007a21ac1ab7a8f063676f27a4fa1f5ea638485",
+          "sizeBytes": 1662862,
           "extraJars": [
             {
               "filename": "fabric-api-0.155.3+26.1.2.jar",
@@ -315,10 +315,10 @@
               "projectVersion": "9.0.0-fabric"
             },
             {
-              "filename": "entityculling-fabric-1.12.2-mc26.1.jar",
-              "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/uX7jTLfw/entityculling-fabric-1.12.2-mc26.1.jar",
-              "sha1": "9fb0383852907663ffc86a5d3aae02a19508d5bf",
-              "sizeBytes": 1521064,
+              "filename": "entityculling-fabric-1.11.3-mc26.1.jar",
+              "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/VhQ51u7a/entityculling-fabric-1.11.3-mc26.1.jar",
+              "sha1": "31cb6f12d73c4b2613fbe61cb3d4483a8c1c786d",
+              "sizeBytes": 1506721,
               "license": "LicenseRef-tr7zw-Protective-License",
               "sourceUrl": "https://github.com/tr7zw/EntityCulling",
               "projectVersion": "1.11.3"
