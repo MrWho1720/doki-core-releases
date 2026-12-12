@@ -10,10 +10,10 @@
           "mc": "1.21.11",
           "loader": "fabric",
           "loaderVersion": null,
-          "coreVersion": "1.7.3",
-          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.7.3/doki-core-1.21.11-1.7.3.jar",
-          "sha1": "d520224acc1ca695e0ebf01b6d1dfbd5a1e7d4c5",
-          "sizeBytes": 1725856,
+          "coreVersion": "1.7.4",
+          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.7.4/doki-core-1.21.11-1.7.4.jar",
+          "sha1": "70ec0b9dce260bb35537e95030048d9400f5e1bb",
+          "sizeBytes": 1726566,
           "extraJars": [
             {
               "filename": "fabric-api-0.141.6+1.21.11.jar",
@@ -116,10 +116,10 @@
           "mc": "26.3",
           "loader": "fabric",
           "loaderVersion": null,
-          "coreVersion": "1.7.3",
-          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.7.3/doki-core-26.3-1.7.3.jar",
-          "sha1": "9177e6f86c5558d434d2d9b88d021720ca78ff49",
-          "sizeBytes": 1694908,
+          "coreVersion": "1.7.4",
+          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.7.4/doki-core-26.3-1.7.4.jar",
+          "sha1": "f43a83856e61c3557e7be655795cd5ff40ae56fb",
+          "sizeBytes": 1695593,
           "extraJars": [
             {
               "filename": "fabric-api-0.165.0+26.3.jar",
@@ -190,10 +190,10 @@
           "mc": "26.2",
           "loader": "fabric",
           "loaderVersion": null,
-          "coreVersion": "1.7.3",
-          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.7.3/doki-core-26.2-1.7.3.jar",
-          "sha1": "d9f9bcecfd3004daa54a0bc8dd5f6cc4001896f5",
-          "sizeBytes": 1697972,
+          "coreVersion": "1.7.4",
+          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.7.4/doki-core-26.2-1.7.4.jar",
+          "sha1": "fdd31de96d0f468f69386aa82154694628db066f",
+          "sizeBytes": 1698661,
           "extraJars": [
             {
               "filename": "fabric-api-0.161.0+26.2.jar",
@@ -264,10 +264,10 @@
           "mc": "26.1.2",
           "loader": "fabric",
           "loaderVersion": null,
-          "coreVersion": "1.7.3",
-          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.7.3/doki-core-26.1.2-1.7.3.jar",
-          "sha1": "d1fbd8922451a7e569fea48a74c434bd48b34fd4",
-          "sizeBytes": 1701452,
+          "coreVersion": "1.7.4",
+          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.7.4/doki-core-26.1.2-1.7.4.jar",
+          "sha1": "7a26fe2892f4368092499eee1a409ed18f452df5",
+          "sizeBytes": 1702141,
           "extraJars": [
             {
               "filename": "fabric-api-0.155.3+26.1.2.jar",
