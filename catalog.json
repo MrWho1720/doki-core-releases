@@ -10,10 +10,10 @@
           "mc": "1.21.11",
           "loader": "fabric",
           "loaderVersion": null,
-          "coreVersion": "1.7.4",
-          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.7.4/doki-core-1.21.11-1.7.4.jar",
-          "sha1": "70ec0b9dce260bb35537e95030048d9400f5e1bb",
-          "sizeBytes": 1726566,
+          "coreVersion": "2.0.0",
+          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v2.0.0/doki-core-1.21.11-2.0.0.jar",
+          "sha1": "73d769dda36ed03b491b555a7c36ca1fc4e3cf4e",
+          "sizeBytes": 2280121,
           "extraJars": [
             {
               "filename": "fabric-api-0.141.6+1.21.11.jar",
@@ -113,13 +113,87 @@
       "blurb": "The 26 line.",
       "builds": [
         {
+          "mc": "26.4.1",
+          "loader": "fabric",
+          "loaderVersion": null,
+          "coreVersion": "2.0.0",
+          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v2.0.0/doki-core-26.4.1-2.0.0.jar",
+          "sha1": "d97a991b9a26d85bbcd4dc93350f0f08131c18aa",
+          "sizeBytes": 2248999,
+          "extraJars": [
+            {
+              "filename": "fabric-api-0.170.1+26.4.1.jar",
+              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/PBs6hru1/fabric-api-0.170.1%2B26.4.1.jar",
+              "sha1": "d78a69488620b6a8b3cd890c750adc2ebd03b312",
+              "sizeBytes": 1846734,
+              "license": "Apache-2.0",
+              "sourceUrl": "https://github.com/FabricMC/fabric-api",
+              "projectVersion": "0.170.1+26.4.1"
+            },
+            {
+              "filename": "sodium-fabric-0.9.4+mc26.4.jar",
+              "url": "https://cdn.modrinth.com/data/AANobbMI/versions/Q5eO2uNw/sodium-fabric-0.9.4%2Bmc26.4.jar",
+              "sha1": "db5d21e783f2cf8d8beaaca2e4e41acf39368463",
+              "sizeBytes": 2228088,
+              "license": "LicenseRef-Polyform-Shield-1.0.0",
+              "sourceUrl": "https://github.com/CaffeineMC/sodium",
+              "projectVersion": "mc26.4-0.9.4-fabric"
+            },
+            {
+              "filename": "iris-fabric-1.12.5+mc26.4.1.jar",
+              "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/nBF8yX1c/iris-fabric-1.12.5%2Bmc26.4.1.jar",
+              "sha1": "add77f9aecc9426eb8ed566d90115a2b88c672fa",
+              "sizeBytes": 3358877,
+              "license": "LGPL-3.0-only",
+              "sourceUrl": "https://github.com/IrisShaders/Iris",
+              "projectVersion": "1.12.5+26.4.1-fabric"
+            },
+            {
+              "filename": "lithium-fabric-0.27.1+mc26.4.jar",
+              "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/8yeb3Imo/lithium-fabric-0.27.1%2Bmc26.4.jar",
+              "sha1": "990e22075068ae96cbf3c2f4400fd8e1fc893f64",
+              "sizeBytes": 926695,
+              "license": "LGPL-3.0-only",
+              "sourceUrl": "https://github.com/caffeinemc/lithium-fabric",
+              "projectVersion": "mc26.4-0.27.1-fabric"
+            },
+            {
+              "filename": "ferritecore-9.0.0-fabric.jar",
+              "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+              "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc",
+              "sizeBytes": 72677,
+              "license": "MIT",
+              "sourceUrl": "https://github.com/malte0811/FerriteCore",
+              "projectVersion": "9.0.0-fabric"
+            },
+            {
+              "filename": "entityculling-fabric-1.12.3-mc26.4.jar",
+              "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/kPeEL9g4/entityculling-fabric-1.12.3-mc26.4.jar",
+              "sha1": "e4125a71ac38e06a85d3bef9e2dc0f18558dbebb",
+              "sizeBytes": 1525850,
+              "license": "LicenseRef-tr7zw-Protective-License",
+              "sourceUrl": "https://github.com/tr7zw/EntityCulling",
+              "projectVersion": "1.12.3"
+            },
+            {
+              "filename": "bbe-fabric-1.5.1+mc26.4.jar",
+              "url": "https://cdn.modrinth.com/data/ONZm0H7Y/versions/bwLxL7oP/bbe-fabric-1.5.1%2Bmc26.4.jar",
+              "sha1": "ed1e3bbcee1e62956113a39ce0bf1d03e22750e6",
+              "sizeBytes": 212554,
+              "license": "LGPL-3.0-or-later",
+              "sourceUrl": "https://github.com/ceeden/betterblockentities",
+              "projectVersion": "1.5.1+mc26.4"
+            }
+          ]
+        },
+        {
           "mc": "26.3",
           "loader": "fabric",
           "loaderVersion": null,
-          "coreVersion": "1.7.4",
-          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.7.4/doki-core-26.3-1.7.4.jar",
-          "sha1": "f43a83856e61c3557e7be655795cd5ff40ae56fb",
-          "sizeBytes": 1695593,
+          "coreVersion": "2.0.0",
+          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v2.0.0/doki-core-26.3-2.0.0.jar",
+          "sha1": "ed1c45132d71e9878471b61539e3c630317bed08",
+          "sizeBytes": 2246985,
           "extraJars": [
             {
               "filename": "fabric-api-0.165.0+26.3.jar",
@@ -190,10 +264,10 @@
           "mc": "26.2",
           "loader": "fabric",
           "loaderVersion": null,
-          "coreVersion": "1.7.4",
-          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.7.4/doki-core-26.2-1.7.4.jar",
-          "sha1": "fdd31de96d0f468f69386aa82154694628db066f",
-          "sizeBytes": 1698661,
+          "coreVersion": "2.0.0",
+          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v2.0.0/doki-core-26.2-2.0.0.jar",
+          "sha1": "48c785627d76ff7313636ced52871f9fec98d4f3",
+          "sizeBytes": 2252817,
           "extraJars": [
             {
               "filename": "fabric-api-0.161.0+26.2.jar",
@@ -264,10 +338,10 @@
           "mc": "26.1.2",
           "loader": "fabric",
           "loaderVersion": null,
-          "coreVersion": "1.7.4",
-          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v1.7.4/doki-core-26.1.2-1.7.4.jar",
-          "sha1": "7a26fe2892f4368092499eee1a409ed18f452df5",
-          "sizeBytes": 1702141,
+          "coreVersion": "2.0.0",
+          "jarUrl": "https://github.com/MrWho1720/doki-core-releases/releases/download/core-v2.0.0/doki-core-26.1.2-2.0.0.jar",
+          "sha1": "c0c133b9d11b3bb6a9d6c6236d8aac444ec8a4bd",
+          "sizeBytes": 2254595,
           "extraJars": [
             {
               "filename": "fabric-api-0.155.3+26.1.2.jar",
